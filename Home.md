@@ -66,6 +66,8 @@ mapa_loc
 
 Feito! Agora você pode customizar o seu mapa.  Veja o help da função `?ggmap` para mais informações.
 
+Para visualizar o html deste arquivo Rmarkdown clique [aqui](https://rpubs.com/lhmet/mapa_loc).
+
 ### Informações da seção
 
 ```{r}
